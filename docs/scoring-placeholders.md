@@ -1,7 +1,9 @@
-﻿# Scoring placeholders
+# Missing bonus questions
 
-The scoring files are notes for later class scoring material.
+The slides for Sessions 2, 3, and 4 announce bonus questions but do not include their statements. I have not found separate handouts for those questions. The notes record where to look.
 
-They should stay small until the grading rule is written. When the rule is ready, I will add real code or a clear text note that explains the score calculation.
+- [Session 2 bonus](../notes/s2p-scoring.md)
+- [Session 3 bonus](../notes/s3p-scoring.md)
+- [Session 4 bonus](../notes/s4p-bonus.md)
 
-A placeholder should not pretend to be a finished grader.
+Session 6 includes its [traffic rate problem and worked answer](../notes/s6p-bonus.md).

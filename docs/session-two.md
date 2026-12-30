@@ -1,7 +1,7 @@
-﻿# Session 2 notes
+# Session 2 notes
 
 Session 2 focuses on functions and related algebra work.
 
-The files use the `s2p` prefix. Several examples use SymPy, so I check both syntax and the printed symbolic result after edits.
+The files use the `s2p` prefix. For Problems 7 and 8, the [written proofs](../notes/s2p7-8.md) explain why each claim holds across the full domain.
 
-The scoring file is still a note placeholder.
+The [bonus question](../notes/s2p-scoring.md) was announced without its statement.

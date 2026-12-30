@@ -5,7 +5,6 @@ I use this repo as a small shelf for code I write while explaining math problems
 Most files follow this naming pattern:
 
 - `s1p1.py` means session 1, problem 1.
-- `s2p-scoring.py` means a scoring note for session 2.
 - `func.py` is a short Python function example.
 
 ## Run A Script
@@ -47,17 +46,17 @@ Some scripts print symbolic answers with SymPy. A few scripts draw plots with Nu
 - [Problem 4](s2p4.py)
 - [Problem 5](s2p5.py)
 - [Problem 6](s2p6.py)
-- [Problems 7 and 8](s2p7-8.py)
+- [Problems 7 and 8](s2p7-8.py), with [proofs](notes/s2p7-8.md)
 - [Problem 9](s2p9.py)
 - [Problem 10](s2p10.py)
 - [Problem 11](s2p11.py)
-- [Scoring note](s2p-scoring.py)
+- [Bonus question note](notes/s2p-scoring.md)
 
 ### Session 3: Functions, Part 2
 
 - [Problem 1](s3p1.py)
-- [Problem 2](s3p2.py)
-- [Scoring note](s3p-scoring.py)
+- [Problem 2](s3p2.py), with a [proof](notes/s3p2.md)
+- [Bonus question note](notes/s3p-scoring.md)
 
 ### Session 4: Limits And Continuity, Part 1
 
@@ -72,15 +71,21 @@ Some scripts print symbolic answers with SymPy. A few scripts draw plots with Nu
 - [Problem 9](s4p9.py)
 - [Problem 10](s4p10.py)
 
-The scoring files are still placeholders.
+### Session 6: Limits And Continuity, Part 2
+
+- [Traffic rate bonus](s6p-bonus.py), with the [worked answer](notes/s6p-bonus.md)
+
+The [bonus question notes](docs/scoring-placeholders.md) record which statements are missing from the class materials.
 
 ## Extra Notes
 
-- `docs/problem-index.md` lists the Python files and sizes.
+- `docs/problem-index.md` shows how to list the Python files.
 - `notes` has one short note for each script.
 - `docs/running-scripts.md` explains how I run examples.
 - `docs/review-check.md` is the check I use before committing code examples.
 - `scripts/compile_problem_files.py` compiles the root Python files.
-- `tests` has small checks for file names, requirements, and Python syntax.
+- `tests` checks file names, requirements, Python syntax, and selected worked answers.
+
+Run the tests from the repo root with `python -m unittest discover -s tests`.
 
 

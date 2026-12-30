@@ -1,21 +1,5 @@
-﻿# s2p-scoring.py
+# Session 2 bonus question
 
-I use this note to remember where `s2p-scoring.py` fits in the class examples.
+Page 37 of the session deck announces a bonus question without giving its text. The earlier `s2p-scoring.py` file had no answer. The original question statement is needed before a worked answer can be written.
 
-This file is a session 2 scoring note. It has 27 bytes in the current repo.
-
-## Run
-
-```powershell
-python s2p-scoring.py
-```
-
-## Check
-
-After changing this file, I compile it with:
-
-```powershell
-python -m py_compile s2p-scoring.py
-```
-
-If the script draws a plot, I also check the figure window or saved output by hand.
+This is separate from [Problems 7 and 8](s2p7-8.md).
