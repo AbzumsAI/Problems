@@ -1,22 +1,11 @@
-# session 1
-# algebra
-# problem num. 5
+"""Show that the arithmetic mean is at least the geometric mean."""
 
 import sympy as sp
 
-# Define the variables
-x, y = sp.symbols('x y', real=True, nonnegative=True)
-
-# Define the inequality
-inequality = (x + y) / 2 - sp.sqrt(x * y)
-
-# Simplify the expression
-simplified_inequality = sp.simplify(inequality)
-
-# Prove that the inequality is always non-negative
-is_non_negative = sp.simplify(simplified_inequality) >= 0
-
-# Output the result
-print("The inequality (x + y)/2 >= sqrt(xy) is:", is_non_negative)
+x, y = sp.symbols("x y", nonnegative=True)
+difference = (sp.sqrt(x) - sp.sqrt(y))**2 / 2
 
 
+if __name__ == "__main__":
+    print("(x + y)/2 - sqrt(x*y) = (sqrt(x) - sqrt(y))**2 / 2")
+    print("A square is nonnegative. Equality holds exactly when x = y.")

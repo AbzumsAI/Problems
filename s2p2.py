@@ -1,22 +1,14 @@
-# session 2
-# functions
-# problem num. 2
+"""Solve the relation x = y / sqrt(1 + y**2) for real y."""
 
-import sympy as sp
+from sympy import sqrt, symbols
 
-# Define the symbols
-y = sp.symbols('y', real=True)
+x = symbols("x", real=True)
 
-# Define the relation
-x = y / sp.sqrt(1 + y**2)
-
-# Solve for y in terms of x
-y_solutions = sp.solve(x - y / sp.sqrt(1 + y**2), y)
-
-# Check if there is exactly one solution for y
-if len(y_solutions) == 1:
-    print("The relation is a function because each x corresponds to exactly one y.")
-else:
-    print("The relation is not a function because some x values correspond to more than one y.")
+# The denominator is positive, so x and y have the same sign.
+# Squaring gives y**2 = x**2 / (1 - x**2) on -1 < x < 1.
+y = x / sqrt(1 - x**2)
 
 
+if __name__ == "__main__":
+    print(f"y = {y}")
+    print("There is exactly one y for each x in (-1, 1), and none outside.")

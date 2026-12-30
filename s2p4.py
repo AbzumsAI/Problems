@@ -1,30 +1,16 @@
-# session 2
-# functions
-# problem num. 4
+"""Find the constants inside the nested radical in Session 2, Problem 4."""
 
-import sympy as sp
+from sympy import sqrt, symbols
 
-# Define the symbols
-x, a, b = sp.symbols('x a b', real=True, nonnegative=True)
+x = symbols("x", real=True, nonnegative=True)
+f = sqrt(x + sqrt(x))
+g = sqrt(x - sqrt(x))
+a, b = 2, 1
+combined = sqrt(a * x + 2 * sqrt(x**2 - b * x))
 
-# Define the functions f(x) and g(x)
-f = sp.sqrt(x + sp.sqrt(x))
-g = sp.sqrt(x - sp.sqrt(x))
 
-# Compute (f + g)(x)
-f_plus_g = f + g
-
-# Given expression for (f + g)(x)
-given_expression = sp.sqrt(a*x + 2*sp.sqrt(x**2) - b*x)
-
-# Simplify the given expression
-given_expression_simplified = sp.simplify(given_expression)
-
-# Equate the computed sum to the given expression
-equation = sp.Eq(f_plus_g, given_expression_simplified)
-
-# Solve for a and b
-solution = sp.solve(equation, (a, b))
-
-print(f"The values of a and b are: {solution}")
-
+if __name__ == "__main__":
+    print("The common real domain is x = 0 or x >= 1.")
+    print("Squaring the sum gives 2*x + 2*sqrt(x**2 - x).")
+    print(f"a = {a}, b = {b}")
+    print(f"(f + g)(x) = {combined}")

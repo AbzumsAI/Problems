@@ -1,25 +1,18 @@
-# session 1
-# algebra
-# problem num. 2
+"""Find the nonnegative solutions of the two equations in Problem 2."""
 
 import sympy as sp
 
-# Define the variables
-a, b, c = sp.symbols('a b c', real=True, nonnegative=True)
+t = sp.symbols("t", nonnegative=True)
+root_sum = 3 + t
+root_difference = (6 - t) / root_sum
 
-# Define the equations
-eq1 = a - b + sp.sqrt(c) - 6
-eq2 = sp.sqrt(a) + sp.sqrt(b) - sp.sqrt(c) - 3
-
-# Solve the system of equations
-solutions = sp.solve((eq1, eq2), (a, b, c))
-
-# Display the solutions
-for sol in solutions:
-    a_val, b_val, c_val = sol
-    print(f"a = {a_val}, b = {b_val}, c = {c_val}")
+# The roots are nonnegative for all t >= 0 because 3 + t >= abs(root_difference).
+a = ((root_sum + root_difference) / 2)**2
+b = ((root_sum - root_difference) / 2)**2
+c = t**2
 
 
-
-
-    
+if __name__ == "__main__":
+    print("Let t = sqrt(c) be any nonnegative number.")
+    print(f"a = {a}, b = {b}, c = {c}")
+    print("There is no unique triple without another condition.")

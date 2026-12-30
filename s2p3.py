@@ -29,4 +29,6 @@ g_y = g_of_f.subs(x, x_expr)
 # Simplify g(y)
 g_y_simplified = sp.simplify(g_y)
 
-print(f"The function g(x) is: {g_y_simplified}")
+print(f"The function g(y) is: {g_y_simplified}")
+print("The composition determines g(y) for y other than 1 and 1/4.")
+print("The value at y = 1 is not determined. At y = 1/4 the formula has a pole.")

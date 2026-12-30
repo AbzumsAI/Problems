@@ -1,31 +1,17 @@
-# session 2
-# functions
-# problem num. 9
+"""Check injectivity on the positive integers."""
 
-def f(n):
+
+def f(n: int) -> int:
     if n % 2 == 0:
-        return n // 2  # Even case
-    else:
-        return (1 - n) // 2  # Odd case
+        return n // 2
+    return (1 - n) // 2
 
-def is_one_to_one():
-    # Create a dictionary to store outputs and their corresponding inputs
-    output_dict = {}
 
-    # Test for a reasonable range of natural numbers (e.g., 1 to 1000)
-    for n in range(1, 1001):
-        result = f(n)
-        if result in output_dict:
-            # If the output is already in the dictionary, the function is not one-to-one
-            print(f"The function is not one-to-one because f({n}) = f({output_dict[result]}) = {result}")
-            return False
-        else:
-            # Store the output and its corresponding input
-            output_dict[result] = n
+def inverse(value: int) -> int:
+    return 2 * value if value > 0 else 1 - 2 * value
 
-    # If no duplicates are found, the function is one-to-one
-    print("The function is one-to-one.")
-    return True
 
-# Check if the function is one-to-one
-is_one_to_one()
+if __name__ == "__main__":
+    print("The function is injective on the positive integers.")
+    print("Even inputs give positive outputs. Odd inputs give nonpositive outputs.")
+    print("If 0 is included in N, it is not injective: f(0) = f(1) = 0.")

@@ -39,12 +39,16 @@ plt.grid(True)
 plt.legend()
 
 # Plot h(x)
-# Avoid division by zero by excluding x = -5
-x_values_h = np.linspace(-10, 10, 400)
-x_values_h = x_values_h[x_values_h != -5]  # Exclude x = -5
+# Plot the branches separately so no line crosses the pole.
+x_left = np.linspace(-10, -5.05, 200)
+x_right = np.linspace(-4.95, 10, 200)
 
 plt.subplot(1, 3, 3)
-plt.plot(x_values_h, h(x_values_h), label='$h(x) = \\frac{2x - 4}{x + 5}$', color='red')
+plt.plot(x_left, h(x_left), label='$h(x) = \\frac{2x - 4}{x + 5}$', color='red')
+plt.plot(x_right, h(x_right), color='red')
+plt.axvline(-5, color='gray', linestyle=':')
+plt.axhline(2, color='gray', linestyle=':')
+plt.ylim(-16, 16)
 plt.title('Graph of $h(x)$')
 plt.xlabel('x')
 plt.ylabel('h(x)')

@@ -1,25 +1,14 @@
-# session 3
-# functions
-# problem num. 2
+"""Find all solutions of x*f(x) - y*f(y) = (x - y)*f(x + y)."""
 
-from sympy import symbols, Eq, simplify
+from sympy import symbols
 
-# Define symbols
-x, y, k = symbols('x y k')
+x, a, b = symbols("x a b", real=True)
+solution = a * x + b
 
-# Define the function f(x) = kx
-f = lambda x: k * x
 
-# Define the functional equation
-left_side = x * f(x) - y * f(y)
-right_side = (x - y) * f(x + y)
-equation = Eq(left_side, right_side)
-
-# Simplify the equation
-simplified_eq = simplify(equation)
-
-# Check if the equation holds true
-if simplified_eq == True:
-    print("The function f(x) = kx satisfies the equation for any constant k.")
-else:
-    print("The function f(x) = kx does not satisfy the equation.")
+if __name__ == "__main__":
+    print("Subtract f(0) and call the new function F.")
+    print("Taking y = -x gives F(-x) = -F(x).")
+    print("Compare the equations at (x, y) and (x, -y).")
+    print("With u = x + y and v = x - y, this gives v*F(u) = u*F(v).")
+    print(f"Set v = 1. All solutions are f(x) = {solution}.")

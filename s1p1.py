@@ -17,7 +17,7 @@ solution = sp.solve(eq, x)
 if solution:
     x_value = solution[0]
     a_plus_b = sp.sqrt(4 * x_value + 26)
-    print(f"The value of √(x+11) + √(x+3) is: {a_plus_b}")
+    print(f"The value of sqrt(x+11) + sqrt(x+3) is: {a_plus_b}")
 else:
     print("No solution found.")
 
