@@ -3,7 +3,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-PATTERN = re.compile(r"s\d+p(\d+|\d+-\d+|-scoring)\.py")
+PATTERN = re.compile(r"s\d+p(?:\d+(?:-\d+)?|-bonus)\.py\Z")
 
 
 class ProblemNameTest(unittest.TestCase):

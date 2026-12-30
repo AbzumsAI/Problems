@@ -1,17 +1,14 @@
-# session 4
-# limits and continuity
-# problem num. 6
+"""Explain the infinite limit of 1/x**2 at zero."""
 
-import sympy as sp
+from sympy import limit, symbols
 
-# Define the variable and the function
-x = sp.symbols('x')
-f = 1 / x**2
+x = symbols("x", real=True)
+left = limit(1 / x**2, x, 0, dir="-")
+right = limit(1 / x**2, x, 0, dir="+")
 
-# Calculate the limit
-limit_value = sp.limit(f, x, 0)
 
-# Print the result
-print("The value of the limit is:", limit_value)
-
-# the answer is wrong. why? :)
+if __name__ == "__main__":
+    print(f"Left limit: {left}")
+    print(f"Right limit: {right}")
+    print("For M > 0, 0 < abs(x) < 1/sqrt(M) implies 1/x**2 > M.")
+    print("The limit is positive infinity, not a finite real number.")

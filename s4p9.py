@@ -1,17 +1,13 @@
-# session 4
-# limits and continuity
-# problem num. 9
+"""Find the left-hand limit of x * floor(1/x) at zero."""
 
-import numpy as np
+from math import floor
 
-def limit_expression(x):
-    return x * np.abs(1 / x)
 
-# Values approaching 0 from the negative side
-x_values = [-0.1, -0.01, -0.001, -0.0001]
+def expression(x: float) -> float:
+    return x * floor(1 / x)
 
-# Calculate the expression for each x value
-for x in x_values:
-    print(f"x = {x}, value = {limit_expression(x)}")
 
-# the answer is wrong. why? :)
+if __name__ == "__main__":
+    print("For x < 0, floor(1/x) <= 1/x < floor(1/x) + 1.")
+    print("Multiplication by x reverses the inequalities: 1 <= x*floor(1/x) < 1 - x.")
+    print("Both bounds approach 1. The left-hand limit is 1.")
