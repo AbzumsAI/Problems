@@ -6,4 +6,4 @@ The [README](../README.md#sessions) groups the assignments by session and links 
 python scripts/list_problem_files.py
 ```
 
-The bonus questions are listed in the [course notes](scoring-placeholders.md), not in the script list.
+The [bonus index](scoring-placeholders.md) links the recovered questions to their written proofs.

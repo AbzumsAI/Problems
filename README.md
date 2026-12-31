@@ -37,6 +37,7 @@ Some scripts print symbolic answers with SymPy. A few scripts draw plots with Nu
 - [Problem 3](s1p3.py)
 - [Problem 4](s1p4.py)
 - [Problem 5](s1p5.py)
+- [Bonus: equal sums of powers](notes/s1p-bonus.md)
 
 ### Session 2: Functions, Part 1
 
@@ -50,13 +51,13 @@ Some scripts print symbolic answers with SymPy. A few scripts draw plots with Nu
 - [Problem 9](s2p9.py)
 - [Problem 10](s2p10.py)
 - [Problem 11](s2p11.py)
-- [Bonus question note](notes/s2p-scoring.md)
+- [Bonus: additivity on natural numbers](notes/s2p-scoring.md)
 
 ### Session 3: Functions, Part 2
 
 - [Problem 1](s3p1.py)
 - [Problem 2](s3p2.py), with a [proof](notes/s3p2.md)
-- [Bonus question note](notes/s3p-scoring.md)
+- [Bonus: additivity and multiplication](notes/s3p-scoring.md)
 
 ### Session 4: Limits And Continuity, Part 1
 
@@ -70,12 +71,13 @@ Some scripts print symbolic answers with SymPy. A few scripts draw plots with Nu
 - [Problem 8](s4p8.py)
 - [Problem 9](s4p9.py)
 - [Problem 10](s4p10.py)
+- [Bonus: the affine identity](notes/s4p-bonus.md)
 
 ### Session 6: Limits And Continuity, Part 2
 
 - [Traffic rate bonus](s6p-bonus.py), with the [worked answer](notes/s6p-bonus.md)
 
-The [bonus question notes](docs/scoring-placeholders.md) record which statements are missing from the class materials.
+The [bonus index](docs/scoring-placeholders.md) links the original questions to their worked answers.
 
 ## Extra Notes
 

@@ -1,9 +1,11 @@
-# Missing bonus questions
+# Math bonus problems
 
-The slides for Sessions 2, 3, and 4 announce bonus questions but do not include their statements. I have not found separate handouts for those questions. The notes record where to look.
+Workshop 2 has the original problems for Sessions 1 through 4 on pages 14 through 17. The Session 6 deck contains its traffic rate problem on page 32.
 
-- [Session 2 bonus](../notes/s2p-scoring.md)
-- [Session 3 bonus](../notes/s3p-scoring.md)
-- [Session 4 bonus](../notes/s4p-bonus.md)
-
-Session 6 includes its [traffic rate problem and worked answer](../notes/s6p-bonus.md).
+| Session | Topic |
+| --- | --- |
+| 1 | [Equal sums of powers](../notes/s1p-bonus.md) |
+| 2 | [Additivity on natural numbers](../notes/s2p-scoring.md) |
+| 3 | [Additivity and multiplication](../notes/s3p-scoring.md) |
+| 4 | [The affine identity](../notes/s4p-bonus.md) |
+| 6 | [Traffic rate](../notes/s6p-bonus.md) |
